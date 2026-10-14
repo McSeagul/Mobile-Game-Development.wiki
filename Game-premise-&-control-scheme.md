@@ -6,7 +6,7 @@ Its intended to be an auto-jumper where an astronaut jumps from asteroid to aste
 
 [Link to control scheme .png](https://github.com/McSeagul/Mobile-Game-Development/blob/main/ProjectProposal/GameControlSchemeFixed.drawio.png)
 
-Image attached below
+## Image attached below
 
 <img width="703" height="822" alt="GameControlSchemeFixed drawio" src="https://github.com/user-attachments/assets/35dd3386-9a15-4928-9c98-7397092cad81" />
 
