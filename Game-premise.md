@@ -6,5 +6,9 @@ Its intended to be an auto-jumper where an astronaut jumps from asteroid to aste
 
 [Link to control scheme .png](https://github.com/McSeagul/Mobile-Game-Development/blob/main/ProjectProposal/GameControlSchemeFixed.drawio.png)
 
+Image attached below
+
+<img width="703" height="822" alt="GameControlSchemeFixed drawio" src="https://github.com/user-attachments/assets/35dd3386-9a15-4928-9c98-7397092cad81" />
+
 ## Who is it for?
 The game is intended to be an android game for general audiences, hence its simple, accessible control scheme and premise. The game is mainly intended to be played in portrait mode, as it is not a competitor for landscape gaming applications. It’s intended to be something the user plays quickly when they are bored, waiting, or in the bathroom. Beating one level at a time over the course of the day. 
